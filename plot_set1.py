@@ -152,10 +152,10 @@ def run_all_problems_with_profile():
             original_metrics = {
                 "Purity metric": row["Purity"],
                 "Hypervolume": row["Hypervolume"],
-                "the number of obtained nondominated points": row["Nondominated points"],
-                "the average CPU time(ms)": row["CPU Time(ms)"],
-                "the average number of iterations": row["Iter"],
-                "the average CPU time for each iteration": row["CPU Time/Iter"],
+                "nondominated points": row["Nondominated points"],
+                "the average CPU time": row["CPU Time(ms)"],
+                "av number of iters": row["Iter"],
+                "av time for each iter": row["CPU Time/Iter"],
                 "IGD+": row["IGD+"],
                 "the average stepsize": row["Stepsize"]
             }
@@ -166,10 +166,10 @@ def run_all_problems_with_profile():
     metric_configs = {
         "Purity metric": {"tau_max": 2},
         "Hypervolume": {"tau_max": 4},
-        "the number of obtained nondominated points": {"tau_max": 3},
-        "the average CPU time(ms)": {"tau_max": 200},
-        "the average number of iterations": {"tau_max": 250},
-        "the average CPU time for each iteration": {"tau_max": 8},
+        "nondominated points": {"tau_max": 3},
+        "the average CPU time": {"tau_max": 200},
+        "av number of iters": {"tau_max": 250},
+        "av time for each iter": {"tau_max": 8},
         "IGD+": {"tau_max": 6},
         "the average stepsize": {"tau_max":120}
     }

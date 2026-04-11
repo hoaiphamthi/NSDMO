@@ -110,10 +110,10 @@ def run_all_data():
             original_metrics = {
                 "Purity metric": row["Purity"],
                 "Hypervolume": row["Hypervolume"],
-                "the number of obtained nondominated points": row["Nondominated points"],
+                "nondominated points": row["Nondominated points"],
                 "the average CPU time": row["CPU Time"],
-                "the average number of iterations": row["Iter"],
-                "the average CPU time for each iteration": row["CPU Time/Iter"],
+                "av number of iters": row["Iter"],
+                "av time for each iter": row["CPU Time/Iter"],
                 "IGD+": row["IGD+"],
                 "the average stepsize": row["Stepsize"]
             }
@@ -123,10 +123,10 @@ def run_all_data():
     metric_configs = {
         "Purity metric": {"tau_max": 1.2},
         "Hypervolume": {"tau_max": 1.2},
-        "the number of obtained nondominated points": {"tau_max": 1.2},
+        "nondominated points": {"tau_max": 1.2},
         "the average CPU time": {"tau_max": 3},
-        "the average number of iterations": {"tau_max": 3},
-        "the average CPU time for each iteration": {"tau_max": 3},
+        "av number of iters": {"tau_max": 3},
+        "av time for each iter": {"tau_max": 3},
         "IGD+": {"tau_max": 30},
         "the average stepsize": {"tau_max": 3}
     }
