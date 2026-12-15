@@ -251,7 +251,7 @@ def run_problem(nmax=200, N=50, k=100, methods=None, computePoints=None,
 # Plot performance profile for a given metric
 def performance_profiles_plot(results, methods, metric_name, tau_max_main=300, zoom_xlim=None, num_points=100, save_png=True):
     problems = list(results.keys())
-    invert_metrics = {"Purity metric", "Hypervolume", "the number of obtained nondominated points", "the average stepsize"}
+    invert_metrics = {"Purity metric", "Hypervolume", "nondominated points", "the average stepsize"}
 
     r = defaultdict(list)
     for problem in problems:
@@ -382,7 +382,7 @@ def run_all_data(nmax, N_list=(20, 50, 100, 150), k_list=(100, 150, 200),
             original_metrics = {
                 "Purity metric": row["Purity"],
                 "Hypervolume": row["Hypervolume"],
-                "the number of obtained nondominated points": row["Nondominated points"],
+                "nondominated points": row["Nondominated points"],
                 "the average CPU time": row["CPU Time"],
                 "av number of iters": row["Iter"],
                 "av time for each iter": row["CPU Time/Iter"],
@@ -395,7 +395,7 @@ def run_all_data(nmax, N_list=(20, 50, 100, 150), k_list=(100, 150, 200),
     metric_configs = {
         "Purity metric": {"tau_max": 7},
         "Hypervolume": {"tau_max": 1.6},
-        "the number of obtained nondominated points": {"tau_max": 80},
+        "nondominated points": {"tau_max": 80},
         "the average CPU time": {"tau_max": 90},
         "av number of iters": {"tau_max": 70},
         "av time for each iter": {"tau_max": 4},
