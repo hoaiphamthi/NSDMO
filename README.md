@@ -28,7 +28,6 @@ Notation: the number of features, denoted by $n$ in the paper, is denoted by p i
 where the factor $1/N$ of the first objective is replaced by $1/(2N)$, as well as the routines for generating the data (see Section 4).
 Similar to `main_data.py`, this file runs the algorithms on the training set, computes the performance indicators, prints the results, exports them to an Excel file,
 saves the outcome-space figures as PDF files, and computes the performance profiles (saved as `PerformanceProfiles_<metric>_set3.png`).
-Notation: the number of markers, denoted by $n$ in the paper, is denoted by p in the code (e.g., p = k * N, and the column p of the Excel results).
 
 - The `dataset` folder consists of two subfolders, `X_data` and `y_data`, which store the metric X and the prediction vector y for each dataset, respectively.
 All files are saved in .npy format for efficient data loading. Starting with the raw data (as referenced in the paper), we performed initial preprocessing steps,
